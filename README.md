@@ -54,6 +54,7 @@ The right AI tool paired with the right data sources changes everything.
 | [AgentGPT](https://agentgpt.reworkd.ai) | Via tools | Browser-based autonomous agent |
 | [MetaGPT](https://github.com/geekan/MetaGPT) | Via tools | Multi-agent for software development |
 | [OpenClaw](https://openclaw.ai) | Native | Personal AI assistant agent |
+| [ProPR](https://github.com/integry/propr) | Via ProPR MCP | Runs coding agents in parallel in separate Docker containers and Git worktrees, turning labeled GitHub issues into reviewable pull requests. |
 
 ## Multi-Agent Frameworks
 
